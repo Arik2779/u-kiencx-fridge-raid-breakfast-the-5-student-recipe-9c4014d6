@@ -15,7 +15,7 @@ Ingredients
 - 1 slice bread
 - 50g frozen spinach
 - 1 tsp oil
-- Salt, pepper and chilli flakes
+- Salt (a pinch), pepper (a pinch) and chilli flakes (a pinch)
 
 Steps
 1. Toast the bread in a dry pan over medium heat, 1 minute a side. Set aside.
